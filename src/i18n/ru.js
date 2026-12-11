@@ -23,7 +23,7 @@ export default {
     whatsapp: "Написать в WhatsApp",
     waText: "Добрый день! Хотел бы воспользоваться услугой портер такси.",
     chips: ["Круглосуточно 24/7", "Бишкек и весь Кыргызстан", "Грузчики по запросу"],
-    imgAlt: "Белый грузовой фургон Mercedes Sprinter на дороге",
+    imgAlt: "Наш белый Hyundai Porter с бортовым кузовом",
   },
 
   form: {
@@ -78,14 +78,14 @@ export default {
         name: "Hyundai Porter",
         text: "Манёвренный грузовичок для города: мебель, коробки, стройматериалы, бытовая техника.",
         tags: ["Город", "Мебель", "Стройматериалы"],
-        alt: "Грузовик Hyundai Porter",
+        alt: "Наш грузовик Hyundai Porter",
       },
       {
         key: "sprinter",
         name: "Mercedes-Benz Sprinter",
         text: "Вместительный фургон для крупных грузов, квартирных и офисных переездов.",
         tags: ["Переезды", "Крупные грузы", "Межгород"],
-        alt: "Фургон Mercedes-Benz Sprinter",
+        alt: "Наш Mercedes-Benz Sprinter с будкой",
       },
     ],
   },

@@ -23,12 +23,12 @@ const Fleet = () => {
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           {f.items.map((car) => (
             <article key={car.key} className="overflow-hidden rounded-3xl bg-white text-ink">
-              <div className="aspect-[3/2] w-full overflow-hidden bg-line">
+              <div className="aspect-[4/3] w-full overflow-hidden bg-line">
                 <img
                   src={PHOTOS[car.key]}
                   alt={car.alt}
                   width="1200"
-                  height="800"
+                  height="900"
                   loading="lazy"
                   className="h-full w-full object-cover"
                 />

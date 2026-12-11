@@ -1,6 +1,6 @@
 import { useLang } from "../i18n";
 import { SITE, telHref, waHref } from "../config/site";
-import { sprinter } from "../assets";
+import { porter } from "../assets";
 import { PhoneIcon, ChatIcon, CheckIcon } from "./Icons";
 
 const Hero = () => {
@@ -70,7 +70,7 @@ const Hero = () => {
           <div aria-hidden="true" className="absolute -inset-3 rotate-2 rounded-[28px] bg-brand" />
           <div className="relative overflow-hidden rounded-3xl border-4 border-white shadow-lift">
             <img
-              src={sprinter}
+              src={porter}
               alt={h.imgAlt}
               width="1200"
               height="800"

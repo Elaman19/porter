@@ -24,7 +24,7 @@ export default {
     whatsapp: "WhatsApp'ка жазуу",
     waText: "Саламатсызбы! Портер такси кызматын колдонгум келет.",
     chips: ["Күнү-түнү 24/7", "Бишкек жана бүт өлкө", "Жүк ташуучулар суралганда"],
-    imgAlt: "Жолдогу ак Mercedes Sprinter жүк фургону",
+    imgAlt: "Биздин ак Hyundai Porter жүк унаасы",
   },
 
   form: {
@@ -79,14 +79,14 @@ export default {
         name: "Hyundai Porter",
         text: "Шаарга ыңгайлуу чакан жүк унаасы: эмерек, коробкалар, курулуш материалдары, тиричилик техникасы.",
         tags: ["Шаар", "Эмерек", "Курулуш материалдары"],
-        alt: "Hyundai Porter жүк унаасы",
+        alt: "Биздин Hyundai Porter жүк унаасы",
       },
       {
         key: "sprinter",
         name: "Mercedes-Benz Sprinter",
         text: "Чоң жүктөр, батир жана офис көчүрүү үчүн батымдуу фургон.",
         tags: ["Көчүү", "Чоң жүктөр", "Шаарлар аралык"],
-        alt: "Mercedes-Benz Sprinter фургону",
+        alt: "Биздин будкалуу Mercedes-Benz Sprinter",
       },
     ],
   },
